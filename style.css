@@ -1,0 +1,205 @@
+/* Apartado general de la pagina web*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/*Apartado de la cabecera y el boton del menu */
+header {
+    background-color: #2c2b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+header h1 {
+    font-size: 3rem;
+}
+
+/* Contenedor del botón menú  */
+#menu-contenedor {
+    position: relative;
+}
+
+/* Botón menú */
+#btn-menu {
+    background-color: #c012;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#btn-menu:hover {
+    background-color: #922b21;
+}
+
+/* Opciones del boton menu cuando lo desplegas */
+#menu-opciones {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    min-width: 150px;
+    z-index: 10;
+}
+
+#menu-opciones a {
+    display: block;
+    padding: 10px 16px;
+    color: #333;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+#menu-opciones a:hover {
+    background-color: #f5f5f5;
+}
+
+/* SECCIONES*/
+.seccion {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.seccion h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #7c3c3c;
+    
+    
+}
+
+/* Apartado de la galeria(fotos)*/
+.galeria-principal img {
+    width: 100%;
+    max-width: 650px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.miniaturas {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.miniaturas img {
+    width: 100px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.miniaturas img:hover {
+    border: 2px solid #c0392b;
+}
+
+/* Apartado de la calculadora junto con sus botones correspondientes*/
+.calculadora-box {
+    background-color: white;
+    border: 1.5px solid #ddd;
+    border-radius: 8px;
+    padding: 25px;
+    display: inline-block;
+    text-align: left;
+}
+
+.calculadora-box label {
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.calculadora-caja input,
+.calculadora-caja select {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+     margin-top: 15px;
+    margin-right: 10px;
+}
+
+.calculadora-caja input {
+    width: 70px;
+}
+
+.calculadora-caja button {
+    padding: 7px 16px;
+    background-color: #2c2c2c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.calculadora-caja button:hover {
+    background-color: #c039;
+}
+
+#resultado {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #3c2b;
+    text-align: center;
+}
+
+/* Apartado de registro (nombre y email)*/
+form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+form input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 180px;
+}
+
+form button {
+    padding: 8px 20px;
+    background-color: #2c2c2c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+form button:hover {
+    background-color: #c0392b;
+}
+
+#mensaje-enviado {
+    width: 100%;
+    color: green;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+}
